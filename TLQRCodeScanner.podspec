@@ -7,12 +7,12 @@
 #
 
 Pod::Spec.new do |s|
-  s.name             = 'QRCodeScanner'
+  s.name             = 'TLQRCodeScanner'
   s.version          = '0.1.0'
   s.summary          = 'A lightweight QR code and barcode scanner for iOS.'
 
   s.description      = <<-DESC
-QRCodeScanner is a lightweight iOS library for scanning QR codes and barcodes
+TLQRCodeScanner is a lightweight iOS library for scanning QR codes and barcodes
 using AVFoundation. It supports 11 barcode formats, photo library recognition,
 flashlight toggle, and provides a clean delegate-based API.
                        DESC
