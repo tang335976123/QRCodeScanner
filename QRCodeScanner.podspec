@@ -9,16 +9,12 @@
 Pod::Spec.new do |s|
   s.name             = 'QRCodeScanner'
   s.version          = '0.1.0'
-  s.summary          = 'A short description of QRCodeScanner.'
-
-# This description is used to generate tags and improve search results.
-#   * Think: What does it do? Why did you write it? What is the focus?
-#   * Try to keep it short, snappy and to the point.
-#   * Write the description between the DESC delimiters below.
-#   * Finally, don't worry about the indent, CocoaPods strips it!
+  s.summary          = 'A lightweight QR code and barcode scanner for iOS.'
 
   s.description      = <<-DESC
-TODO: Add long description of the pod here.
+QRCodeScanner is a lightweight iOS library for scanning QR codes and barcodes
+using AVFoundation. It supports 11 barcode formats, photo library recognition,
+flashlight toggle, and provides a clean delegate-based API.
                        DESC
 
   s.homepage         = 'https://github.com/tang335976123/QRCodeScanner'
@@ -28,15 +24,15 @@ TODO: Add long description of the pod here.
   s.source           = { :git => 'https://github.com/tang335976123/QRCodeScanner.git', :tag => s.version.to_s }
   # s.social_media_url = 'https://twitter.com/<TWITTER_USERNAME>'
 
-  s.ios.deployment_target = '10.0'
+  s.ios.deployment_target = '14.0'
+  s.swift_version = '5.0'
 
   s.source_files = 'QRCodeScanner/Classes/**/*'
-  
+
   # s.resource_bundles = {
   #   'QRCodeScanner' => ['QRCodeScanner/Assets/*.png']
   # }
 
   # s.public_header_files = 'Pod/Classes/**/*.h'
-  # s.frameworks = 'UIKit', 'MapKit'
-  # s.dependency 'AFNetworking', '~> 2.3'
+  s.frameworks = 'AVFoundation', 'PhotosUI', 'AudioToolbox'
 end

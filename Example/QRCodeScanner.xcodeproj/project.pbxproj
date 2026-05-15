@@ -29,7 +29,7 @@
 
 /* Begin PBXFileReference section */
 		1BA25FB11CEF593ADEFCAE3E /* Pods-QRCodeScanner_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-QRCodeScanner_Tests.debug.xcconfig"; path = "Target Support Files/Pods-QRCodeScanner_Tests/Pods-QRCodeScanner_Tests.debug.xcconfig"; sourceTree = "<group>"; };
-		4DDFA2FA54AD3C7906BE530B /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; name = LICENSE; path = ../LICENSE; sourceTree = "<group>"; };
+		4DDFA2FA54AD3C7906BE530B /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = LICENSE; path = ../LICENSE; sourceTree = "<group>"; };
 		607FACD01AFB9204008FA782 /* QRCodeScanner_Example.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QRCodeScanner_Example.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		607FACD41AFB9204008FA782 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		607FACD51AFB9204008FA782 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
@@ -42,9 +42,9 @@
 		607FACEB1AFB9204008FA782 /* Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests.swift; sourceTree = "<group>"; };
 		8ED479898A6CA5F10DC48629 /* Pods-QRCodeScanner_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-QRCodeScanner_Tests.release.xcconfig"; path = "Target Support Files/Pods-QRCodeScanner_Tests/Pods-QRCodeScanner_Tests.release.xcconfig"; sourceTree = "<group>"; };
 		B7E2B35B1B4363C9BBF9F61F /* Pods-QRCodeScanner_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-QRCodeScanner_Example.debug.xcconfig"; path = "Target Support Files/Pods-QRCodeScanner_Example/Pods-QRCodeScanner_Example.debug.xcconfig"; sourceTree = "<group>"; };
-		BEAE4CF2481B7DB07E5518B6 /* QRCodeScanner.podspec */ = {isa = PBXFileReference; includeInIndex = 1; name = QRCodeScanner.podspec; path = ../QRCodeScanner.podspec; sourceTree = "<group>"; };
+		BEAE4CF2481B7DB07E5518B6 /* QRCodeScanner.podspec */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = QRCodeScanner.podspec; path = ../QRCodeScanner.podspec; sourceTree = "<group>"; };
 		BFFF6FE5ACCFD0625A289FB3 /* Pods_QRCodeScanner_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_QRCodeScanner_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		C5EE4B085B9A97D6F1D04057 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; name = README.md; path = ../README.md; sourceTree = "<group>"; };
+		C5EE4B085B9A97D6F1D04057 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; name = README.md; path = ../README.md; sourceTree = "<group>"; };
 		D03B97D5EF95A03C88A401B3 /* Pods_QRCodeScanner_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_QRCodeScanner_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		F78DE015A9D407F1D07B1C04 /* Pods-QRCodeScanner_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-QRCodeScanner_Example.release.xcconfig"; path = "Target Support Files/Pods-QRCodeScanner_Example/Pods-QRCodeScanner_Example.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -147,7 +147,6 @@
 				1BA25FB11CEF593ADEFCAE3E /* Pods-QRCodeScanner_Tests.debug.xcconfig */,
 				8ED479898A6CA5F10DC48629 /* Pods-QRCodeScanner_Tests.release.xcconfig */,
 			);
-			name = Pods;
 			path = Pods;
 			sourceTree = "<group>";
 		};
@@ -227,6 +226,7 @@
 			developmentRegion = English;
 			hasScannedForEncodings = 0;
 			knownRegions = (
+				English,
 				en,
 				Base,
 			);
@@ -479,6 +479,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				INFOPLIST_FILE = QRCodeScanner/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MODULE_NAME = ExampleApp;
 				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.demo.$(PRODUCT_NAME:rfc1034identifier)";
@@ -494,6 +495,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				INFOPLIST_FILE = QRCodeScanner/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MODULE_NAME = ExampleApp;
 				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.demo.$(PRODUCT_NAME:rfc1034identifier)";
