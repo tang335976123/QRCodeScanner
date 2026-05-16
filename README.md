@@ -48,6 +48,37 @@ pod 'TLQRCodeScanner', '~> 0.1.0'
 pod install
 ```
 
+### Swift Package Manager
+
+**方式一：Xcode 图形界面**
+
+1. 打开 Xcode → 菜单 `File` → `Add Package Dependencies...`
+2. 在搜索框输入仓库地址：
+   ```
+   https://github.com/tang335976123/QRCodeScanner.git
+   ```
+3. 选择版本规则（推荐 `Up to Next Major Version` → `0.1.0`）
+4. 点击 `Add Package`，选择 `TLQRCodeScanner` 后确认
+
+**方式二：Package.swift**
+
+在 `dependencies` 中添加：
+
+```swift
+dependencies: [
+    .package(
+        url: "https://github.com/tang335976123/QRCodeScanner.git",
+        from: "0.1.0"
+    )
+],
+targets: [
+    .target(
+        name: "YourTarget",
+        dependencies: ["TLQRCodeScanner"]
+    )
+]
+```
+
 ---
 
 ## 使用方法
